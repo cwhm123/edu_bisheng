@@ -1,0 +1,13 @@
+workflow_apis:
+  model_id: 2
+  transcript_knowledge_id: 8
+
+knowledge_qa:
+  model_id: 2
+  knowledge_id: 1
+
+writing_assistant:
+  model_id: 2
+
+speech_to_text:
+  asr_model_id: 0
